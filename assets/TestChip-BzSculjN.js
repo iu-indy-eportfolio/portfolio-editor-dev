@@ -1,0 +1,1 @@
+import{j as s}from"./index-C1Lv2Fuk.js";import{s as e}from"./SampleChip.module-BALA_7Qb.js";function a({test:t}){return t!==!0?null:s.jsx("span",{className:e.chip,"data-testid":"test-chip",title:"A test account: the testbed may write to this student's repo.",children:"Test"})}export{a as T};

@@ -1,0 +1,1 @@
+import{_ as s,aN as o,j as r,dQ as a}from"./index-C1Lv2Fuk.js";function c(){const{user:e}=s(),{search:t}=o();return r.jsx(a,{to:`/instructor/s/${encodeURIComponent(e??"")}${t}`,replace:!0})}export{c as LegacyStudentRedirect};

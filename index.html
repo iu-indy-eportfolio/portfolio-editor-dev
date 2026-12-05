@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="iu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <!--
+      Content-Security-Policy. The app is a static SPA with no inline scripts: one module script, one stylesheet.
+      script-src 'self' (no inline, no eval). style-src keeps 'unsafe-inline' for the style attributes React and
+      the editor write. connect-src is the GitHub REST API only (every read and write is the signed-in person's
+      own token, from the browser). img-src/media-src allow any https: because a block's url may be an external
+      link the author pasted; blob:/data: are staged uploads and fetched repo images. frame-src is the five video
+      and document embed hosts `components/blocks/videoUrl.ts` can build. A <meta> CSP cannot set frame-ancestors.
+      The dev server drops this tag (vite.config.ts), since Vite's dev client needs inline script and a websocket.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' blob: data: https:; font-src 'self'; connect-src 'self' https://api.github.com; frame-src https://www.youtube.com https://player.vimeo.com https://www.loom.com https://www.figma.com https://docs.google.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
+    <title>Loom</title>
+    <!-- Icons: the transparent woven L, so it sits on any browser tab colour. The .ico is the fallback. -->
+    <link rel="icon" href="/portfolio-editor-dev/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/portfolio-editor-dev/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/portfolio-editor-dev/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/portfolio-editor-dev/favicon-48.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/portfolio-editor-dev/apple-touch-icon.png" />
+    <link rel="manifest" href="/portfolio-editor-dev/manifest.webmanifest" />
+    <meta name="theme-color" content="#121a30" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0f1c" media="(prefers-color-scheme: dark)" />
+    <script type="module" crossorigin src="/portfolio-editor-dev/assets/index-C1Lv2Fuk.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfolio-editor-dev/assets/index-VhQoXomS.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
